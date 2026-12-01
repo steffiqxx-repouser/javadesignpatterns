@@ -24,6 +24,30 @@ public class Main {
 	            new Product("Smart Watch", 4599.95)
 	        );
 
+	        catalog.addProduct(
+		            new Product("abc", 2222.99)
+		        );
+	        catalog.addProduct(
+		            new Product("abc", 5555.27)
+		        );
+	        catalog.addProduct(
+		            new Product("abc", 2526.25)
+		        );
+	        catalog.addProduct(
+		            new Product("abc", 2859.25)
+		        );
+	        catalog.addProduct(
+		            new Product("abc", 2221.25)
+		        );
+	        catalog.addProduct(
+		            new Product("abc", 2127.25)
+		        );
+
+	        catalog.addProduct(
+		            new Product("abc", 4527.55)
+		        );
+
+
 	        // Creating iterator
 	        Iterator<Product> iterator =
 	            catalog.createIterator();
