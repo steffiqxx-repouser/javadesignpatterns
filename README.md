@@ -10,6 +10,7 @@ A set of small, standalone Java examples demonstrating object-oriented design pa
 | `ChainOfResponsibilityDesignPattern/` | Chain of Responsibility | Passes a leave-approval request through a hierarchy of approvers. |
 | `CommandDesignPatternExample/` | Command | Encapsulates light on/off requests as command objects invoked by a remote control. |
 | `CompositeDesignPatternExample/` | Composite | Represents individual developers and managers through a common employee abstraction. |
+| `DesignPatternSelectionProblem1/` | Adapter | Adapts A4 print requests to a printer that accepts only A3 and A5 media. |
 | `FacadeDesignPatternExample/` | Facade | Simplifies home-theater controls behind a single facade. |
 | `FactoryDesignPatternExample/` | Factory | Creates document exporters for formats such as PDF, HTML, and Word. |
 | `FlyweightDesignPatternexample/` | Flyweight | Shares tree-type data to reduce repeated object state. |
@@ -31,6 +32,7 @@ A set of small, standalone Java examples demonstrating object-oriented design pa
 ├── ChainOfResponsibilityDesignPattern/
 ├── CommandDesignPatternExample/
 ├── CompositeDesignPatternExample/
+├── DesignPatternSelectionProblem1/
 ├── FacadeDesignPatternExample/
 ├── FactoryDesignPatternExample/
 ├── FlyweightDesignPatternexample/
