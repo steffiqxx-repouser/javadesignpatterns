@@ -7,6 +7,7 @@ A set of small, standalone Java examples demonstrating object-oriented design pa
 | Directory | Pattern / example | What it demonstrates |
 | --- | --- | --- |
 | `BridgeDesignPatternExample/` | Bridge | Separates remote controls from devices such as TVs and radios. |
+| `BuildingBuilderExample/` | Builder | Incrementally assembles a building and permits runtime replacement of construction choices. |
 | `ChainOfResponsibilityDesignPattern/` | Chain of Responsibility | Passes a leave-approval request through a hierarchy of approvers. |
 | `CommandDesignPatternExample/` | Command | Encapsulates light on/off requests as command objects invoked by a remote control. |
 | `CompositeDesignPatternExample/` | Composite | Represents individual developers and managers through a common employee abstraction. |
@@ -29,6 +30,7 @@ A set of small, standalone Java examples demonstrating object-oriented design pa
 ```text
 .
 ├── BridgeDesignPatternExample/
+├── BuildingBuilderExample/
 ├── ChainOfResponsibilityDesignPattern/
 ├── CommandDesignPatternExample/
 ├── CompositeDesignPatternExample/
