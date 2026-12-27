@@ -19,6 +19,7 @@ A set of small, standalone Java examples demonstrating object-oriented design pa
 | `MementoDesignPatternExample/` | Memento | Saves and restores shopping-cart state. |
 | `ProtoTypeDesignPatternExample/` | Prototype | Demonstrates cloning an employee object. The directory uses the spelling `ProtoType`. |
 | `ProxyDesignPatternExample/` | Proxy | Places a proxy in front of a document implementation. |
+| `RailwayTrackBuilderExample/` | Builder | Assembles a railway-track project and refuses construction when route/design inputs are missing. |
 | `StateDesignPatternExample/` | State | Models appointment transitions with separate state classes. |
 | `StrategyDesignPatternExample/` | Strategy | Selects among UPI, debit-card, NEFT, and RTGS payment strategies. |
 | `VisitorDesignPatternExample/` | Visitor | Applies examination-related operations to written and online exam types. |
@@ -42,6 +43,7 @@ A set of small, standalone Java examples demonstrating object-oriented design pa
 ├── MementoDesignPatternExample/
 ├── ProtoTypeDesignPatternExample/
 ├── ProxyDesignPatternExample/
+├── RailwayTrackBuilderExample/
 ├── Sample1/
 ├── Sample3/
 ├── StateDesignPatternExample/
